@@ -1,0 +1,18 @@
+name: Test search
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-search:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'
+      - name: Run search tests
+        run: node test_search.js

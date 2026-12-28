@@ -9,7 +9,9 @@
 
 [**📖 Ўқишни бошлаш → abuyahyo.github.io/buxoriy**](https://abuyahyo.github.io/buxoriy/)
 
-<sub>98 китоб · 7,558 ҳадис · ҳаммаси таржимали · арабча матн · офлайн</sub>
+<sub>97 китоб · 7,558 ҳадис · ҳаммаси таржимали · арабча матн · офлайн</sub>
+
+![Buxoriy reader showing the 97-book catalog](docs/images/reader.png)
 
 </div>
 
@@ -19,7 +21,7 @@
 
 ### 📖 Мазмун
 - **7,558 ҳадис** — Имом Бухорийнинг «Ал-Жомиъ ас-Саҳиҳ» тўпламининг тўлиқ ўзбекча таржимаси
-- **98 китоб** — китоб → боб → ҳадис тартибида уч босқичли навигация
+- **97 китоб** — китоб → боб → ҳадис тартибида уч босқичли навигация
 - **Арабча матн** — ҳар бир ҳадисдаги «Арабча» тугмаси орқали тоза иснод ва матн (7,558/7,558 — 100%), RTL ва Amiri/Noto Naskh Arabic шрифтларида
 - **Изоҳ, ровий ва манба** — баъзи ҳадисларда учраган батафсил шарҳлар сақланиб қолган
 - **Олтин Силсила таржимаси** — Шайх Муҳаммад Содиқ Муҳаммад Юсуф раҳбарлигидаги жамоа таржимаси билан бойитилган
@@ -47,6 +49,14 @@ python3 -m http.server 8765
 ```
 
 Ҳеч қандай қуриш (build) талаб қилинмайди — браузерда ёки оддий статик серверда очилади.
+
+Қидирув функцияларини локал текшириш:
+
+```bash
+node test_search.js
+```
+
+GitHub Actions шу тестни ҳар бир pull request ва `main` тармоғига push пайтида ишга туширади.
 
 > Бош саҳифа дарҳол кўринади: китоблар рўйхати HTML ичида inline сақланади; `index.json` (~2.5 MB) параллель юкланади, `data.json` (~10.9 MB) орқа фондан.
 
@@ -108,7 +118,7 @@ GitHub Pages `main` тармоғидан автоматик тарқатади.
 
 # Sahih al-Bukhari — Uzbek Translation Reader
 
-A single-page PWA with the complete Uzbek translation of Imam al-Bukhari's «Al-Jami' as-Sahih» — **7,558 hadiths across 98 books**, plus a fully separate Arabic-language edition.
+A single-page PWA with the complete Uzbek translation of Imam al-Bukhari's «Al-Jami' as-Sahih» — **7,558 hadiths across 97 books**, plus a fully separate Arabic-language edition.
 
 [**Open the reader**](https://abuyahyo.github.io/buxoriy/) · [**Arabic edition**](https://abuyahyo.github.io/buxoriy/ar/)
 
